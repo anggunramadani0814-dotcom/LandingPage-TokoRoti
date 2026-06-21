@@ -1,0 +1,161 @@
+body{
+    margin: 0;
+    font-family: Arial;
+}
+
+header{
+    background-color: burlywood;
+    padding: 20px;
+    display: flex;
+    position: fixed;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 0;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+h1{
+    color: white
+}
+
+#lg{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin-right: 50px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    background-color: white;
+    color: burlywood;
+    padding: 8px;
+    border-radius: 20px;
+}
+
+
+#home{
+    width: 100%;
+    height: 100vh;
+
+    background-image: url('https://i.pinimg.com/736x/e8/b3/b1/e8b3b11c357992bba1cfd6cd68c3ff71.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay{
+    background-color: rgba(222, 184, 135, 0.5);
+    padding: 20px;
+    margin: auto;
+    border-radius: 30px;
+    text-align: center;
+    align-items: center;
+}
+
+
+#menu{
+    align-items: center;
+    text-align: center;
+}
+
+.category{
+    color: white;
+    margin-top: 50px;
+    margin-bottom: 30px;
+    margin-left: 21%;
+    background-color: burlywood;
+    border-radius: 5px;
+    width: 720px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+}
+
+.container{
+    display: flex;
+    gap: 70px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.gambar{
+    width: 200px;
+    height: 200px;
+    border-radius: 5px;
+}
+
+.menu{
+    align-items: center ;
+    text-align: center;
+}
+
+.name{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.harga{
+    color: green;
+    text-decoration: underline;
+}
+
+
+#about{
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+#about p{
+    font-size: 18px;
+}
+
+#service{
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+}
+
+#service li{
+    text-decoration: none;
+    justify-content: left;
+    font-size: 18px;
+}
+
+#location{
+    padding: 30px;
+}
+
+footer{
+    background-color: burlywood;
+    padding: 30px;
+    align-items: center;
+    text-align: center;
+    font-weight: bold;
+}
